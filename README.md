@@ -24,7 +24,7 @@
 ## 3. Технологический стек
 | Компонент | Технология |
 |------------|:----------:|
-| Frontend | php,css|
+| Frontend | html,css|
 |Backend| Java|
 |База данных | PostgreSQL|
 |Дизайн|Figma|
